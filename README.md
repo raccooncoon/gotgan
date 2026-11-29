@@ -16,6 +16,7 @@
 ## 문서
 
 - [제품 정의](docs/01-product-definition.md)
+- [두 번째 대상에서의 검토 계획](docs/02-second-target-review-plan.md)
 - [개발 계획](docs/plan.md)
 - [계획 수립과 검토 절차](docs/planning-process.md)
 - [참고 자료 분석](docs/references.md)
